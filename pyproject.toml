@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qsim-check"
+version = "0.1.0"
+description = "Does this circuit actually need a quantum computer? Classical simulability check for OpenQASM."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+qsim-check = "qsim_check.cli:main"
+
+[tool.setuptools]
+packages = ["qsim_check"]
